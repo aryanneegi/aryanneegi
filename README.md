@@ -87,6 +87,4 @@
 
 [LinkedIn](https://linkedin.com/in/aryanneegi14)
 
-[Portfolio](https://portfolio-task1-alpha.vercel.app)
-
 [GitHub](https://github.com/aryanneegi)
