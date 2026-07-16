@@ -1,88 +1,166 @@
 # Hi 👋, I'm Aryan Singh
 
-### Full Stack Developer • Data Analytics Enthusiast • CSE Student
+<h3 align="center">Full Stack Developer • Data Analytics Enthusiast • CSE Student</h3>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=36BCF7&lines=Full+Stack+Developer;Data+Analytics+Enthusiast;React+Developer;Open+Source+Learner)](https://git.io/typing-svg)
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&color=36BCF7&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Data+Analytics+Enthusiast;React+%2F+Next.js+Developer;Open+Source+Learner;Building+Projects+That+Solve+Problems" alt="Typing SVG" />
+  </a>
+</p>
+
+---
 
 ## 🚀 About Me
 
-🎓 B.Tech CSE Student at Graphic Era Hill University
+🎓 B.Tech CSE Student at **Graphic Era Hill University**
 
-💻 Passionate about Full Stack Development and Data Analytics
+💻 Passionate about **Full Stack Development, Data Analytics & Problem Solving**
 
-📊 Skilled in SQL, Power BI, Excel, Python, and Data Visualization
+📊 Skilled in **SQL, Power BI, Excel, Python, Data Visualization**
 
-🌱 Currently learning Next.js, System Design, and Advanced Analytics
+🌱 Currently learning **Next.js, System Design, Backend Architecture & Advanced Analytics**
 
-⚡ Love building real-world projects that solve practical problems
+⚡ Love building real-world applications that create impact
 
-🏔️ From Rishikesh, Uttarakhand
+🏔️ Based in **Rishikesh, Uttarakhand**
 
 ---
 
 ## 🧰 Tech Stack
 
-### 👨‍💻 Languages
+### 👨‍💻 Programming Languages
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk)
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,python,java,javascript,typescript" />
+</p>
 
 ### 🌐 Web Development
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,firebase,tailwind,html,css" />
+</p>
 
 ### 📊 Data Analytics
 
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql)
-![PowerBI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
+<p>
+<img src="https://skillicons.dev/icons?i=python,mysql" />
+</p>
+
+- Excel
+- Power BI
+- Pandas
+- NumPy
+- Data Visualization
+- Statistical Analysis
+
+### ⚙️ Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman,docker" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🌾 Smart Agriculture Platform
-- Real-time mandi price tracking
-- WhatsApp alerts
-- Farmer-to-consumer marketplace
+🔹 Real-time mandi price tracking
 
-### 💻 Real-Time Collaborative Code Editor
-- Multi-user coding
-- Live cursor tracking
-- Judge0 code execution
+🔹 WhatsApp notification system
 
-### 🎓 Cloud-Based Virtual Classroom
-- Online lectures
-- Quizzes and assignments
-- Firebase integration
+🔹 Farmer-to-consumer marketplace
 
-### 📈 Bike Sales Analytics Dashboard
-- Excel dashboard
-- Pivot tables
-- Data visualization
+🔹 Gemini AI integration
+
+**Tech:** React, Node.js, MongoDB, Express, WhatsApp API
 
 ---
 
-## 📊 GitHub Stats
+### 💻 Real-Time Collaborative Code Editor
+
+🔹 Multi-user coding environment
+
+🔹 Live cursor tracking
+
+🔹 Judge0 code execution
+
+🔹 Real-time collaboration
+
+**Tech:** React, Socket.io, Node.js, Judge0 API
+
+---
+
+### 🎓 Cloud-Based Virtual Classroom
+
+🔹 Online lectures and classrooms
+
+🔹 Assignment & quiz management
+
+🔹 Teacher and student dashboards
+
+🔹 Firebase authentication
+
+**Tech:** React, Firebase, JavaScript
+
+---
+
+### 📈 Bike Sales Analytics Dashboard
+
+🔹 Interactive Excel dashboard
+
+🔹 Pivot tables and slicers
+
+🔹 KPI tracking
+
+🔹 Business insights visualization
+
+**Tools:** Excel, Pivot Tables, Charts
+
+---
+
+## 📈 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aryanneegi&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanneegi&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=aryanneegi&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanneegi&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-## 🔥 Streak Stats
+---
+
+## 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=aryanneegi&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=aryanneegi&theme=tokyonight&hide_border=true" />
 </p>
-## 🌐 Connect With Me
 
-[LinkedIn](https://linkedin.com/in/aryanneegi14)
+---
 
-[GitHub](https://github.com/aryanneegi)
+## 🏆 Coding Profiles
+
+<p align="center">
+<a href="https://github.com/aryanneegi">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/aryanneegi14">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin" />
+</a>
+</p>
+
+---
+
+## 📫 Connect With Me
+
+📧 Email: **aryannegi0014@gmail.com**
+
+💼 LinkedIn: **https://www.linkedin.com/in/aryanneegi14**
+
+🐙 GitHub: **https://github.com/aryanneegi**
+
+---
+
+## 💡 Fun Fact
+
+> I enjoy transforming ideas into products, solving DSA problems, building web applications, and turning data into meaningful insights.
+
+⭐ If you like my work, consider giving a star to my repositories!
