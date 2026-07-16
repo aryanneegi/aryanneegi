@@ -71,18 +71,16 @@
 
 ## 📊 GitHub Stats
 
-![Aryan's GitHub stats](https://github-readme-stats.vercel.app/api?username=aryanneegi&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aryanneegi&layout=compact)
-
----
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aryanneegi&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanneegi&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ## 🔥 Streak Stats
 
-![GitHub Streak](https://streak-stats.demolab.com?user=aryanneegi)
-
----
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=aryanneegi&theme=tokyonight&hide_border=true" />
+</p>
 ## 🌐 Connect With Me
 
 [LinkedIn](https://linkedin.com/in/aryanneegi14)
