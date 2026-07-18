@@ -8,6 +8,18 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://portfolio-rust-three-4db77ycihq.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🌟_Explore_My_Portfolio-36BCF7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://github.com/aryanneegi">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/aryanneegi14">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
+
 ---
 
 ## 🚀 About Me
@@ -46,12 +58,12 @@
 <img src="https://skillicons.dev/icons?i=python,mysql" />
 </p>
 
-- Excel
-- Power BI
-- Pandas
-- NumPy
-- Data Visualization
-- Statistical Analysis
+* Excel
+* Power BI
+* Pandas
+* NumPy
+* Data Visualization
+* Statistical Analysis
 
 ### ⚙️ Tools & Platforms
 
@@ -64,6 +76,7 @@
 ## 🚀 Featured Projects
 
 ### 🌾 Smart Agriculture Platform
+
 🔹 Real-time mandi price tracking
 
 🔹 WhatsApp notification system
@@ -135,23 +148,11 @@
 
 ---
 
-## 🏆 Coding Profiles
-
-<p align="center">
-<a href="https://github.com/aryanneegi">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
-</a>
-
-<a href="https://www.linkedin.com/in/aryanneegi14">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin" />
-</a>
-</p>
-
----
-
 ## 📫 Connect With Me
 
-📧 Email: **aryannegi0014@gmail.com**
+📧 Email: **[aryannegi0014@gmail.com](mailto:aryannegi0014@gmail.com)**
+
+🌐 Portfolio: **https://portfolio-rust-three-4db77ycihq.vercel.app/**
 
 💼 LinkedIn: **https://www.linkedin.com/in/aryanneegi14**
 
