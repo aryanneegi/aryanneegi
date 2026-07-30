@@ -131,22 +131,6 @@
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=aryanneegi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&cache_seconds=1800" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanneegi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=1800" />
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=aryanneegi&theme=tokyonight&hide_border=true&cache_seconds=1800" />
-</p>
-
----
 
 ## 📊 GitHub Activity Graph
 
